@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divine Proportions</title>
+<meta name="claude:search" content="Website for Divine Proportions, a University of Maryland research team that studies Old Master paintings with today's AI tools. It tells the story of Pacioli's 1509 book on the divine proportion, illustrated by Leonardo, and introduces the faculty mentor. Earth-toned pages with headings in lapis lazuli and vermilion, a strip of historic pigment swatches, and a gold polyhedron turning on an ultramarine roundel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: an elegant, scholarly research site
+   IDEA a painter's palette of historic pigments: earth grounds, precious colours for the words that matter
+   PICTURE a Leonardo-style polyhedron in gold leaf turning on a lapis roundel
+   COLOUR ochre and umber earths as ground; lapis, vermilion, carmine lake and gold for headings and accents
+   TYPE Cormorant Garamond display + Inter text
+   LAYOUT hero title beside the roundel; book story as the main section; phone stacks title, roundel, text */
+:root{color-scheme:light dark;--bg:light-dark(#f3e9d4,#1c140d);--paper:light-dark(#f8f1e2,#241a11);--ink:light-dark(#33241a,#eadfca);--soft:light-dark(#6a5442,#bba98f);--lapis:light-dark(#1f3c8f,#8ea6f0);--ver:light-dark(#c2361c,#f2714f);--lake:light-dark(#8e1f3a,#e07a93);--gold:light-dark(#a57b22,#dcb45a);--rule:light-dark(#d8c6a3,#3a2c1e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+p{margin:0 0 1.05em;max-width:66ch}
+a{color:var(--lapis);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between;padding:16px max(5vw,16px);border-bottom:1px solid var(--rule)}
+nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:700;color:var(--lapis);text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{color:var(--ink);text-decoration:none;display:inline-block;padding:10px 0}
+nav ul a:hover{color:var(--ver)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px 56px;align-items:center}
+.hero h1{font-size:clamp(56px,9vw,112px);color:var(--lapis);font-weight:600}
+.hero .sub{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(26px,3.2vw,38px);color:var(--ver);margin-top:12px;line-height:1.15}
+.hero p{margin-top:22px;font-size:18px;color:var(--soft)}
+.roundel{aspect-ratio:1;width:100%;max-width:440px;justify-self:center;border-radius:50%;background:radial-gradient(circle at 38% 32%,#3557b8,#1a2f74 62%,#10204f);box-shadow:inset 0 0 0 6px #b8912f,inset 0 0 0 8px #6e5216,0 24px 50px -24px rgba(40,25,10,.6);position:relative;overflow:hidden}
+.roundel::after{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% 50%,rgba(255,255,255,.025) 0 2px,transparent 2px 5px);pointer-events:none}
+.roundel svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.roundel{max-width:320px}}
+</style>
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="#top">Divine Proportions</a>
+    <ul><li><a href="#book">About</a></li><li><a href="#mentor">Mentor</a></li><li><a href="#contact">Contact</a></li></ul>
+  </nav>
+  <div class="band wrap hero" id="top">
+    <div>
+      <h1>Divine Proportions</h1>
+      <div class="sub">Old Master paintings through the lens of AI</div>
+      <p>A research team at the University of Maryland bringing together art, art history, mathematics, physics and computer science to ask new questions of the greatest paintings ever made.</p>
+    </div>
+    <div class="roundel" role="img" aria-label="A gold wireframe icosahedron, in the style of Leonardo's drawings for Pacioli, turning slowly on a lapis lazuli disc"><svg id="ico" viewBox="-160 -160 320 320"></svg></div>
+  </div>
+</header>
+
+<style>
+.pigments{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border-block:1px solid var(--rule)}
+.pigments div{min-height:96px;padding:12px;display:flex;align-items:flex-end;font-size:13px;line-height:1.25;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.pigments div.lt{color:#33241a;text-shadow:none}
+@media(max-width:760px){.pigments{grid-template-columns:repeat(4,minmax(0,1fr))}.pigments div{min-height:72px}}
+</style>
+<div class="pigments" aria-label="Historic pigments: lapis lazuli, vermilion, carmine lake, gold leaf, lead-tin yellow, malachite, terre verte, raw umber">
+  <div style="background:#1f3c8f">Lapis lazuli</div>
+  <div style="background:#c2361c">Vermilion</div>
+  <div style="background:#8e1f3a">Carmine lake</div>
+  <div class="lt" style="background:linear-gradient(135deg,#e7c66b,#b8912f 55%,#e0bd5e)">Gold leaf</div>
+  <div class="lt" style="background:#e8cf62">Lead-tin yellow</div>
+  <div style="background:#2f7a5b">Malachite</div>
+  <div class="lt" style="background:#8f9a73">Terre verte</div>
+  <div style="background:#5b4330">Raw umber</div>
+</div>
+
+<style>
+.book{background:var(--paper)}
+.book .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 64px}
+@media(max-width:820px){.book .cols{grid-template-columns:minmax(0,1fr)}}
+.book h2{font-size:clamp(38px,5vw,60px);color:var(--lapis);margin-bottom:28px;max-width:16ch}
+.book h3{font-size:clamp(28px,3vw,36px);color:var(--ver);margin:6px 0 16px}
+.pull{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(24px,2.6vw,30px);line-height:1.25;color:var(--lake);margin:8px 0 22px;padding-left:20px;border-left:2px solid var(--gold)}
+.tools{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:12px}
+.tools li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:14px;align-items:baseline}
+.tools li::before{content:"";width:10px;height:10px;transform:rotate(45deg);background:var(--c)}
+</style>
+<section class="band book" id="book">
+  <div class="wrap">
+    <h2>A mathematician and a painter made a book</h2>
+    <div class="cols">
+      <div>
+        <p>Luca Pacioli, a Franciscan friar and mathematician, wrote <em>De divina proportione</em> in Milan in the late 1490s, and it was printed in Venice in 1509. His friend Leonardo da Vinci drew about sixty geometric solids for it. The book celebrates the "divine proportion", the ratio we now call the golden section.</p>
+        <p>Yet when Pacioli turns to buildings and the human body, he follows the Roman architect Vitruvius and recommends simple whole-number ratios. Painters inherited both traditions, and for five centuries artists and scholars have argued about the hidden geometry of great paintings: golden rectangles, thirds and diagonal armatures drawn over the work of Leonardo, Zurbarán, Vermeer and Sargent.</p>
+        <p class="pull">Which proportions did painters actually use, what did they hide beneath the paint, and what do their choices do to us when we look?</p>
+      </div>
+      <div>
+        <h3>Five centuries later, we have new tools.</h3>
+        <p>Artificial intelligence lets us ask these old questions in ways that were impossible until now. We can:</p>
+        <ul class="tools">
+          <li style="--c:var(--lapis)">alter a masterpiece, moving a figure or shifting a horizon, and measure how viewers respond;</li>
+          <li style="--c:var(--ver)">search thousands of paintings for hidden structure, and test it honestly against chance;</li>
+          <li style="--c:var(--lake)">look beneath the surface with machine learning on infrared and X-ray images;</li>
+          <li style="--c:var(--gold)">read the old treatises at scale, and see what painters were actually taught;</li>
+          <li style="--c:#2f7a5b">ask what generative AI has learned about the Old Masters, and what it has missed.</li>
+        </ul>
+        <p>Divine Proportions brings these tools to the paintings, guided by the people who know them best: painters and art historians working side by side with mathematicians, physicists and computer scientists.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.mentor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px 56px;align-items:start}
+@media(max-width:760px){.mentor{grid-template-columns:minmax(0,1fr)}}
+.mentor h2{font-size:clamp(34px,4vw,48px);color:var(--ver)}
+.mentor h3{font-size:30px;color:var(--lapis);margin-bottom:4px}
+.role{color:var(--soft);margin-bottom:16px}
+</style>
+<section class="band" id="mentor">
+  <div class="wrap mentor">
+    <h2>Faculty mentor</h2>
+    <div>
+      <h3>Dr. Shabnam Jabeen</h3>
+      <p class="role">Associate Clinical Professor of Physics, University of Maryland</p>
+      <p>A particle physicist and member of the CMS experiment at CERN's Large Hadron Collider, with earlier work on the DØ experiment at Fermilab. She leads the Quantum Machine Learning research stream for undergraduates at Maryland, and paints in oils in the Old Master tradition, studying the structure of the paintings she copies. Divine Proportions brings these two practices together.</p>
+      <p><a href="https://qmlfire.github.io/">Visit the Quantum Machine Learning team</a></p>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#3a2818;color:#e8dcc4;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:end}
+footer b{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;color:#dcb45a;font-weight:700}
+footer a{color:#f2c86a}
+</style>
+<footer class="band" id="contact" style="padding-block:36px">
+  <div class="wrap">
+    <div><b>Divine Proportions</b><br>Department of Physics, University of Maryland, College Park</div>
+    <div>Interested? Contact Dr. Shabnam Jabeen through the <a href="https://umdphysics.umd.edu/people/faculty.html">physics faculty directory</a>.</div>
+  </div>
+</footer>
+
+<script>
+{
+const P=(1+Math.sqrt(5))/2,V=[];
+for(const a of[-1,1])for(const b of[-P,P])V.push([0,a,b],[a,b,0],[b,0,a]);
+const E=[];
+for(let i=0;i<12;i++)for(let j=i+1;j<12;j++){const d=Math.hypot(V[i][0]-V[j][0],V[i][1]-V[j][1],V[i][2]-V[j][2]);if(Math.abs(d-2)<1e-6)E.push([i,j])}
+const ico=document.getElementById("ico");
+function draw(t){
+ const ca=Math.cos(t),sa=Math.sin(t),cx=Math.cos(.42),sx=Math.sin(.42),k=66;
+ const Q=V.map(([x,y,z])=>{const x1=x*ca+z*sa,z1=-x*sa+z*ca;return[x1*k,(y*cx-z1*sx)*k,y*sx+z1*cx]});
+ let s="";
+ for(const[i,j]of E){const back=Q[i][2]+Q[j][2]<-.4;s+=`<line x1="${Q[i][0].toFixed(1)}" y1="${Q[i][1].toFixed(1)}" x2="${Q[j][0].toFixed(1)}" y2="${Q[j][1].toFixed(1)}" stroke="${back?'#a8863a':'#f0cf78'}" stroke-width="${back?1.2:2.6}" stroke-opacity="${back?.5:1}" stroke-linecap="round"${back?' stroke-dasharray="4 5"':''}/>`}
+ for(const q of Q)s+=`<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="${q[2]>0?3.6:2}" fill="#f6dc94" fill-opacity="${q[2]>0?1:.45}"/>`;
+ ico.innerHTML=s;
+}
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)draw(.6);
+else{const loop=ts=>{draw(ts/9000);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+}
+</script>
+</body>
+</html>
